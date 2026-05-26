@@ -1,0 +1,27 @@
+bookSeat(0, 0);
+bookSeat(1, 1);
+bookSeat(2, 0);
+bookSeat(0, 1);
+bookSeat(-1, 0);
+bookSeat(3, 0);
+bookSeat(0, -1);
+bookSeat(0, 3);
+bookSeat("1", 0);
+bookSeat(1.5, 0);
+bookSeat(null, 0);
+bookSeat(0, 0, 999);
+Đã đặt ghế tại hàng 0, cột 0
+Giá vé: 50000 VNĐ
+Đã đặt ghế tại hàng 1, cột 1
+Giá vé: 90000 VNĐ
+Đã đặt ghế tại hàng 2, cột 0
+Giá vé: 120000 VNĐ
+Ghế đã được đặt. Vui lòng chọn ghế khác!
+Hàng ghế đặt không hợp lệ
+Hàng ghế đặt không hợp lệ
+Cột ghế đặt không hợp lệ
+Cột ghế đặt không hợp lệ
+Dữ liệu không hợp lệ
+Dữ liệu không hợp lệ
+Dữ liệu không hợp lệ
+Ghế đã được đặt. Vui lòng chọn ghế khác!
